@@ -5,9 +5,10 @@
 ## Mevcut Durum
 * Temel işlevler ve çekirdek yapı oluşturuldu.
 * Konsol / başlangıç seviyesinde çalışmaktadır.
-* Metin Özetleme.
-* Site Bloklama.
-* Derin Öğrenme (Şuanlık lise öğrencileri için soru çözüm açmadan önce sorularla boğuşmaları için eklendi).
+* Eklenen temel özellikler:
+   1-Metin Özetleme.
+   2-Site Bloklama.
+   3-Derin Öğrenme (Şuanlık lise öğrencileri için soru çözüm açmadan önce sorularla boğuşmaları için eklendi).
 
 ## Gelecek Planları (Yol Haritası)
 - [ ] Veritabanı bağlantısının kurulması ve verilerin kalıcı hale getirilmesi
