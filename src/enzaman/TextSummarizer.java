@@ -27,7 +27,7 @@ public class TextSummarizer {
 
         return "Özet: " + first + " " + last;
     }
-    public String findMostFrequentWord(String text) {
+    public String findMostFrequentWord(String text) { //Eğer ilk ve son cümle alakasızsa burdan daha iyi bir fikir edinebilmek için eklendi
         if (text == null || text.trim().length() == 0) {
             return null;
         }
