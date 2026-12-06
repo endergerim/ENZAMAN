@@ -19,7 +19,7 @@ public class DeepLearning {
     public void askAndBlock() {
         String answer = reader.readLine("Derin Öğrenme açılsın mı? (e/h):");
 
-        if (answer.equalsIgnoreCase("e")) {
+        if (answer.toLowerCase(Locale.forLanguageTag("tr")).equals("e")) {
             siteBlocker.blockSites(sites);
             System.out.println("Derin Öğrenme açıldı video çözüm uygulamalarına erişim engellendi.");
         } else {
