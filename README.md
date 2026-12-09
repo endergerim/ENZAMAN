@@ -8,7 +8,6 @@ EN az efor,bol ZAMAN
 ## Mevcut Durum
 * Temel işlevler ve çekirdek yapı oluşturuldu.
 * Konsol / başlangıç seviyesinde çalışmaktadır.
-<<<<<<< Updated upstream
 * Eklenen temel özellikler:
 * 
    1-Metin Özetleme.(Ai'ın yaptığı özetleme ile karşılaştırıldığında çok ilkel bir özetlemedir. ) 
