@@ -1,11 +1,8 @@
 package enzaman;
 
-import java.io.BufferedReader;
-import java.io.BufferedWriter;
-import java.io.FileReader;
-import java.io.FileWriter;
-import java.io.IOException;
+import java.io.*;
 import java.util.ArrayList;
+
 
 public class BlockSite {
     private static final String HOSTS_PATH = "C:\\Windows\\System32\\drivers\\etc\\hosts";

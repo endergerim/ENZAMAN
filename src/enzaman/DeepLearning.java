@@ -5,10 +5,10 @@ public class DeepLearning {
     private ConsoleReader reader;
 
     private String[] sites = {
-        "instagram.com",
-        "www.instagram.com",
-        "facebook.com",
-        "www.facebook.com"
+        "https://www.3dyayinlari.com/video-cozumler",
+        "https://ucdortbesvideo.frns.in/",
+        "https://dijital.palmeyayinevi.com/SolutionApp/SolutionPublic/Solutions",
+        "https://aydindijital.com/SolutionApp/SolutionPublic/Solutions"
     };
 
     public DeepLearning(ConsoleReader reader) {

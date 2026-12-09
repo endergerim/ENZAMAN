@@ -1,1 +1,11 @@
 /bin/
+
+# Özel bilgiler
+.env
+.env.local
+secrets.json
+appsettings.Development.json
+
+# Gizli anahtarlar
+*.key
+*.pem
